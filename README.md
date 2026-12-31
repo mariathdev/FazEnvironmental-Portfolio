@@ -1,8 +1,8 @@
 <h1 align="center">FAZ Environmental</h1>
 <p align="center"><strong>Da escolha de um treinamento ao pedido de proposta.</strong></p>
-<p align="center"><a href="https://mariathdev.github.io/FazEnvironmental-Portfolio/">Percorrer o site</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
+<p align="center"><a href="https://faz.waguri.dev/">Percorrer o site</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
-[![Tela de FAZ Environmental](telas/1.jpg)](https://mariathdev.github.io/FazEnvironmental-Portfolio/)
+[![Tela de FAZ Environmental](telas/1.jpg)](https://faz.waguri.dev/)
 
 Organizei a apresentação dos serviços ambientais para quem precisa planejar um treinamento. A ficha de cada curso mostra o objetivo e o escopo antes do contato comercial.
 
@@ -18,7 +18,7 @@ Organizei a apresentação dos serviços ambientais para quem precisa planejar u
 
 ## Como explorar
 
-Abra o [tour](https://mariathdev.github.io/FazEnvironmental-Portfolio/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
+Abra o [tour](https://faz.waguri.dev/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
 
 Esta edição de portfólio contém apenas o visualizador em HTML, CSS e JavaScript e as capturas selecionadas.
 
