@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'"
+  /><title>FAZ Environmental · Matheus Mariath</title
+  ><link rel="stylesheet" href="style.css" />
+  <script defer src="tour.js"></script>
+  <body>
+    <header>
+      <a href="https://github.com/mariathdev">Matheus Mariath</a
+      ><a href="https://github.com/mariathdev/FazEnvironmental-Portfolio"
+        >Ver no GitHub ↗</a
+      >
+    </header>
+    <main>
+      <section>
+        <div>
+          <small>Serviços ambientais</small>
+          <h1>FAZ Environmental</h1>
+          <p>
+            Organizei a apresentação dos serviços ambientais para quem precisa
+            planejar um treinamento. A ficha de cada curso mostra o objetivo e o
+            escopo antes do contato comercial.
+          </p>
+          <nav aria-label="Telas">
+            <button aria-pressed="true">Início</button
+            ><button aria-pressed="false">Treinamento</button
+            ><button aria-pressed="false">No celular</button>
+          </nav>
+        </div>
+        <div class="steps">
+          <button id="prev" aria-label="Anterior">←</button
+          ><output>01 / 03</output
+          ><button id="next" aria-label="Próxima">→</button>
+        </div>
+      </section>
+      <article aria-live="polite">
+        <figure>
+          <a
+            href="telas/1.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Início"
+            ><img src="telas/1.jpg" alt="FAZ Environmental · Início"
+          /></a>
+          <figcaption>
+            Separei o acesso aos serviços da apresentação do método de trabalho
+            da empresa.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/2.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar Treinamento"
+            ><img src="telas/2.jpg" alt="FAZ Environmental · Treinamento"
+          /></a>
+          <figcaption>
+            A equipe encontra o escopo do treinamento e o atalho para solicitar
+            uma proposta na mesma página.
+          </figcaption>
+        </figure>
+        <figure hidden>
+          <a
+            href="telas/3.jpg"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ampliar No celular"
+            ><img src="telas/3.jpg" alt="FAZ Environmental · No celular"
+          /></a>
+          <figcaption>
+            Os atalhos continuam disponíveis logo abaixo da introdução.
+          </figcaption>
+        </figure>
+      </article>
+    </main>
+    <footer>
+      Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a>
+    </footer>
+  </body>
+</html>
