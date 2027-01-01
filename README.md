@@ -1,6 +1,6 @@
 <h1 align="center">FAZ Environmental</h1>
 <p align="center"><strong>Da escolha de um treinamento ao pedido de proposta.</strong></p>
-<p align="center"><a href="https://faz.waguri.dev/">Percorrer o site</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
+<p align="center"><a href="https://faz.waguri.dev/">Abrir demonstração</a> · <a href="https://fazenvironmental.com.br/">Site oficial ↗</a> · <a href="#telas">Telas</a> · <a href="https://github.com/mariathdev">Matheus Mariath</a></p>
 
 [![Tela de FAZ Environmental](telas/1.jpg)](https://faz.waguri.dev/)
 
@@ -18,8 +18,10 @@ Organizei a apresentação dos serviços ambientais para quem precisa planejar u
 
 ## Como explorar
 
-Abra o [tour](https://faz.waguri.dev/) ou baixe o repositório e abra `index.html`. Use as setas para navegar e toque em uma captura para ampliá-la. As telas são imagens. Os botões do site original e os formulários ficam inativos.
+[Abra a demonstração interativa](https://faz.waguri.dev/). Explore os serviços, abra o treinamento IMO I e teste o formulário de proposta.
 
-Esta edição de portfólio contém apenas o visualizador em HTML, CSS e JavaScript e as capturas selecionadas.
+Use dados fictícios. Os formulários funcionam em modo de demonstração, sem encaminhar informações ao cliente.
+
+O arquivo `index.html` abre a galeria local. Clique em uma captura para entrar na página correspondente da demonstração online.
 
 <p align="center"><sub>Desenvolvido por <a href="https://waguri.dev/">waguri.dev</a></sub></p>
